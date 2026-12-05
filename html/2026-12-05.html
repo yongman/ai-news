@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="2026 年 12 月 5 日 AI 每日资讯：模型、产品、行业、论文与观点精选。">
+  <title>AI 每日资讯 · 2026-12-05</title>
+  <style>
+    :root { color-scheme: light; --ink: #172033; --muted: #667085; --accent: #5146e5; --line: #e7e9f0; --paper: #fff; --canvas: #f5f6fb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--canvas); color: var(--ink); font: 16px/1.8 system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
+    main { width: min(880px, calc(100% - 32px)); margin: 42px auto; padding: clamp(24px, 5vw, 56px); background: var(--paper); border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 12px 40px #1720330c; }
+    h1 { margin: 0 0 8px; font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1.2; letter-spacing: -.04em; }
+    h1::before { content: "DAILY AI BRIEFING"; display: block; margin-bottom: 14px; color: var(--accent); font-size: .72rem; letter-spacing: .16em; }
+    h2 { margin: 2.2em 0 .8em; padding-bottom: .4em; border-bottom: 1px solid var(--line); font-size: 1.4rem; }
+    h3 { margin: 1.25em 0 .45em; font-size: 1.08rem; line-height: 1.55; }
+    p, li { color: #344054; }
+    blockquote { margin: 0 0 2em; padding: 12px 16px; border-left: 3px solid var(--accent); border-radius: 0 8px 8px 0; background: #f5f4ff; color: var(--muted); }
+    blockquote p { margin: 0; color: inherit; }
+    a { color: #4338ca; text-decoration: none; text-underline-offset: 3px; }
+    a:hover { text-decoration: underline; }
+    ol, ul { padding-left: 1.5em; }
+    li { padding-left: .2em; margin: .55em 0; }
+    li > ul { margin-top: .35em; }
+    strong { color: var(--ink); }
+    @media (max-width: 600px) { main { width: 100%; margin: 0; padding: 28px 20px; border: 0; border-radius: 0; } body { font-size: 15px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+<h1>AI 每日资讯 · 2026-12-05</h1>
+<blockquote>
+<p>来源：<a href="https://aihot.news/daily/2026-12-05">AIHOT 日报</a>。收录北京时间 12 月 4 日 08:00 至 12 月 5 日 08:00 的动态。</p>
+</blockquote>
+<h2>头条</h2>
+<h3><a href="https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa">千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文</a></h3>
+<p>阿里千问团队发布 Qwen4-35B-A3B，Hugging Face 提供 day-0 支持。模型为原生多模态 MoE，约 35B 主参数、每 token 约 3.8B 激活，另有约 20.5B PLE 参数，支持文本、图像、视频输入和 1M token 上下文窗口，采用 Apache-2.0 许可。</p>
+<h2>模型发布 / 更新</h2>
+<ol>
+<li><a href="https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa">千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文</a> · Hugging Face 官方团队博客（另有 6 家报道）<ul>
+<li>同一事件的相关报道：<a href="https://aihot.news/items/nd9c2jktrnbqzcybrwsp9wqhz">Artificial Analysis 评测</a>、<a href="https://aihot.news/items/bqy7fgy3szg6ibqtwh6df2eap">vLLM Day-0 支持</a>。</li>
+</ul>
+</li>
+<li><a href="https://aihot.news/items/uepa6z2ds4czrd90eom9kg1c1">实测 MiniMax M4：2.74 万亿参数 MoE 模型在算力约束下的表现</a> · 公众号「数字生命卡兹克」（另有 1 家报道）<ul>
+<li>作者实测 MiniMax 新发布的旗舰模型 M4：总参数 2.74T、激活参数 66B、上下文 100 万 token，并称模型将开源。其技术报告披露，使用华为昇腾 950DT 运行 2.74T 模型实现单芯片每秒 1589 token 吞吐，依赖 MSA2 稀疏注意力和 MFlashKV 将部分显存需求转为 SSD 存储。</li>
+</ul>
+</li>
+<li><a href="https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78">Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分</a> · Artificial Analysis<ul>
+<li>评测称 M4 Intelligence Index 得 47 分，较 M3 的 19 分提升 28 分，追平 Kimi K3.1 Pro (max)，为两家中国实验室模型中的最高分。</li>
+</ul>
+</li>
+</ol>
+<h2>产品发布 / 更新</h2>
+<ol>
+<li><a href="https://aihot.news/items/r5lkdmfkd21ij28hz1grhotyu">Unsloth 发布 Qwen4-35B-A3B 动态 GGUF 量化，18GB 内存即可本地运行</a> · Unsloth（另有 1 家报道）<ul>
+<li>Unsloth 宣布可通过 Unsloth Dynamic GGUF 在 18GB 内存上本地运行 Qwen4-35B-A3B，并上传 MLX 量化，支持通过 Unsloth Desktop 自动 offload。其图表列出 UD-IQ1_S 9.3GB 至 UD-Q8_K_XL 38.8GB 的硬件需求档位。</li>
+</ul>
+</li>
+<li><a href="https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah">Comfy Agent 正式登陆 ComfyUI Desktop 本地版</a> · Comfy Blog<ul>
+<li>Comfy 官方宣布 Comfy Agent 已在本地 ComfyUI Desktop 上线，可使用本地 GPU、模型和自定义节点构建并运行工作流；该智能体与 Comfy Cloud 使用同一版本。</li>
+</ul>
+</li>
+</ol>
+<h2>行业动态</h2>
+<ol>
+<li><a href="https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh">Nvidia CEO 黄仁勋在参议院听证会遭两党质询</a> · TechCrunch：AI（另有 1 家报道）<ul>
+<li>黄仁勋在参议院银行委员会接受约三小时质询。议员指责其为利润牺牲国家安全；他承认芯片走私存在，但否认知情出售，并确认与前 Megaspeed CEO Alice Huang 的关系。后者的公司因涉嫌向中国转移 AI 芯片正接受联邦调查。</li>
+</ul>
+</li>
+<li><a href="https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm">据 WSJ 报道 OpenAI 年化收入 500 亿美元，较内部预测低近 20%</a> · The Decoder：AI News（另有 2 家报道）<ul>
+<li>据《华尔街日报》援引知情人士报道，OpenAI 截至 11 月底的年化收入为 500 亿美元，与两个月前基本持平，比内部季度预测低近 20%；报道将差距归因于 GPT-6.2 推出反响平淡，而 GPT-6 在 9 月发布时反响良好。</li>
+</ul>
+</li>
+<li><a href="https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez">OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标</a> · IT之家·人工智能<ul>
+<li>彭博社 12 月 5 日报道，格雷格·布罗克曼本周四向员工发送备忘录，称 IPO 前不再以用户数量作为最重要指标，转而以“时间折现收入”作为“北极星”指标，周活跃用户数则视为间接指标。</li>
+</ul>
+</li>
+<li><a href="https://aihot.news/items/rdickp8zooc1r408faowh23p6">SemiAnalysis 分析美中芯片与 AI 政策升级：从 GPU 贸易数据到 RASA 与 MATCH</a> · SemiAnalysis<ul>
+<li>分析指出中美贸易统计存在巨大缺口，中国自马来西亚、印尼等地进口的服务器 ASP 达 35–45 万美元，显示 AI 芯片经中间国家和地区流入规模可观；文章还梳理 BIS 临时最终规则、RASA 与 MATCH 等政策走向及中方反制路径。</li>
+</ul>
+</li>
+</ol>
+<h2>论文研究</h2>
+<ol>
+<li><a href="https://aihot.news/items/ih2qaor2jm39ytx1whcloy0cc">OpenRouter 按真实用量和成本排名 AI 编码智能体</a> · OpenRouter：Announcements<ul>
+<li>OpenRouter 根据 2026 年 10 月 4 日至 11 月 2 日的 token 用量排名平台上的 CLI 编码智能体。Claude Code 以 44.69T token（占 22.3%，环比 +74%）居专用编码智能体首位；通用智能体 Hermes Agent 总量最高，为 52.54T。</li>
+</ul>
+</li>
+<li><a href="https://aihot.news/items/m9d6jt4ft6bvmh6x21eopef12">腾讯混元开放 Hy4 数学模型权重，发布 HYM140 评测并开源 HyProver</a> · 公众号「腾讯混元」（另有 2 家报道）<ul>
+<li>腾讯混元开放 Hy4 权重，公开数学开放问题评测集 HYM140 中 52 道已解题目的原始思维链轨迹，并开源多智能体证明系统 HyProver。评测中 GPT-6.1 Sol 单次通过率为 59.3%、每题成本 1.55 美元；Hy4 通过率为 26.4%、幻觉率为 9.5%。报道还称 Hy4 解决了 Hammer 于 1961 年提出的两点源定向 X 射线凸体确定问题等开放难题。</li>
+</ul>
+</li>
+</ol>
+<h2>技巧与观点</h2>
+<ol>
+<li><a href="https://aihot.news/items/g7wvhko57mnad1e9ywaio0he8">OpenRouter 实测 4 种 Agent 跨会话记忆设计</a> · OpenRouter：Announcements<ul>
+<li>OpenRouter 使用 12 个合成会话、8 个精确问答和 Claude Haiku 5.5、GPT-6 Luna、DeepSeek V4.1 Flash，对比全量历史、摘要笔记、检索、笔记加检索四种记忆设计；摘要笔记以不到 1% 的 token 追平全量历史。</li>
+</ul>
+</li>
+</ol>
+<h2>快讯</h2>
+<ul>
+<li>12-04 00:00 · <a href="https://aihot.news/items/gy26m1p5q53urk3m8f1sef2oy">Anthropic 首席科学家回应 OpenAI 前沿限速提案，公开预训练损失曲线并指出损失指标的三个缺陷</a> · Anthropic Research</li>
+<li>12-05 05:43 · <a href="https://aihot.news/items/arkg6payphdrjnlot6nq4h5bp">Amazon 发布 Chronos-3：用自然语言引导时间序列预测</a> · Amazon Science</li>
+<li>12-03 08:00 · <a href="https://aihot.news/items/e280ab2r3mh0noemd07ir9izg">Mistral 发布物理基础模型 Crash Dynamics，秒级预测整车正面碰撞变形</a> · Mistral AI</li>
+<li>12-05 00:00 · <a href="https://aihot.news/items/o8y09hlmr0s8g7j8bce9lnqhg">OpenAI 与加州政府达成合作，为州和地方政府员工提供 ChatGPT Enterprise</a> · OpenAI</li>
+<li>12-05 02:04 · <a href="https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c">纳德拉宣布 Copilot Fusion 登顶 Artificial Analysis 编码智能体指数</a> · Satya Nadella</li>
+<li>12-03 08:00 · <a href="https://aihot.news/items/chy1pqqfkaza4gi6mqhzrbuaj">UC Berkeley 团队发布 FantasticML 基准，专家验证 48 项任务评测智能体 ML 研究能力</a> · Berkeley RDI</li>
+<li>12-04 02:00 · <a href="https://aihot.news/items/posglspcr95zro6k253o2zvyy">Gemini API 推出会话中途系统指令与工具更新（预览版）</a> · Google Blog：AI</li>
+<li>12-05 06:50 · <a href="https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu">Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上</a> · Ado Kukic</li>
+<li>12-04 10:53 · <a href="https://aihot.news/items/kpfau9nz82dhl4016wab9t01u">Qwen4-35B-A3B 支持 SGLang 本地运行，RTX 5090 解码速度达 512.1 tok/s</a> · 通义千问 / Qwen</li>
+<li>12-05 03:04 · <a href="https://aihot.news/items/lthd6hlvvmt4m5lwj248kgdrk">Anthropic 员工讲解 Claude Code prompt hook 的配置与用法</a> · Ado Kukic</li>
+</ul>
+    </article>
+  </main>
+</body>
+</html>
