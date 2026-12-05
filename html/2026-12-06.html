@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="2026 年 12 月 6 日 AI 每日资讯：后量子安全、英伟达合规、OpenAI 指标与 AI 研究。">
+  <title>AI 每日资讯 · 2026-12-06</title>
+  <style>
+    :root { color-scheme: light; --ink: #172033; --muted: #667085; --accent: #5146e5; --line: #e7e9f0; --paper: #fff; --canvas: #f5f6fb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--canvas); color: var(--ink); font: 16px/1.8 system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
+    main { width: min(880px, calc(100% - 32px)); margin: 42px auto; padding: clamp(24px, 5vw, 56px); background: var(--paper); border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 12px 40px #1720330c; }
+    h1 { margin: 0 0 8px; font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1.2; letter-spacing: -.04em; }
+    h1::before { content: "DAILY AI BRIEFING"; display: block; margin-bottom: 14px; color: var(--accent); font-size: .72rem; letter-spacing: .16em; }
+    h2 { margin: 2.2em 0 .8em; padding-bottom: .4em; border-bottom: 1px solid var(--line); font-size: 1.4rem; }
+    ol { padding-left: 1.5em; }
+    li { padding-left: .25em; margin: 1.2em 0; color: #344054; }
+    li p { margin: .35em 0; }
+    a { color: #4338ca; text-decoration: none; text-underline-offset: 3px; }
+    a:hover { text-decoration: underline; }
+    .meta, .disclaimer { color: var(--muted); font-size: .93rem; }
+    .notice { margin: 0 0 2em; padding: 14px 18px; border-left: 3px solid var(--accent); border-radius: 0 8px 8px 0; background: #f5f4ff; color: var(--muted); }
+    .notice p { margin: 0; }
+    .tag { color: var(--accent); font-size: .85rem; font-weight: 650; }
+    @media (max-width: 600px) { main { width: 100%; margin: 0; padding: 28px 20px; border: 0; border-radius: 0; } body { font-size: 15px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+      <h1>AI 每日资讯 · 2026-12-06</h1>
+      <div class="notice"><p>来源：<a href="https://aihot.news/">AIHOT 精选</a>，近 24 小时资讯；整理时间：北京时间 2026 年 12 月 6 日 06:00。AIHOT 的 12 月 6 日日报尚未发布（日报每天 08:00 发布），以下内容据其近 24 小时精选整理，并非 12 月 6 日日报。</p></div>
+      <h2>今日要点</h2>
+      <p>AI 安全议题聚焦于先进模型发现的密码学弱点及后量子迁移；与此同时，英伟达披露延迟提交季报和内控复查，OpenAI 的经营指标转向营收。AIHOT 还收录了 MCP 工具加载优化和机器学习研究智能体评测基准。</p>
+      <h2>精选资讯</h2>
+      <ol>
+        <li>
+          <p><span class="tag">行业</span> · <a href="https://aihot.news/items/ujdegcwcs84zpwby1npilkvrb">Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点</a></p>
+          <p class="meta">Anthropic Newsroom · 北京时间 12 月 5 日 00:00</p>
+          <p>两家公司称，在测试尚未发布的模型时，分别发现了互联网部分密码学机制的弱点。声明称问题根源于既有数学基础、不影响 NIST 后量子标准，当前对公众没有即时威胁；双方计划加快迁移准备。<a href="https://www.anthropic.com/news/joint-statement-cryptography">原文</a></p>
+        </li>
+        <li>
+          <p><span class="tag">行业</span> · <a href="https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej">英伟达向 SEC 提交延迟申报通知，披露内控缺陷与合规复查</a></p>
+          <p class="meta">TechCrunch · 北京时间 12 月 5 日 09:29</p>
+          <p>据报道，英伟达申请延后提交 10-Q 季报，并预计在宽限期内完成。申报通知提到财务报告内部控制存在重大缺陷，公司也将复查出口管制合规及相关披露。<a href="https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/">原文</a></p>
+        </li>
+        <li>
+          <p><span class="tag">行业</span> · <a href="https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2">Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密</a></p>
+          <p class="meta">Replit Blog · 北京时间 12 月 5 日 08:00</p>
+          <p>Replit 表示，其所有已发布应用均已启用支持后量子加密的混合密钥交换，用户无需操作；公司接下来会升级内部系统，并让安全扫描器检查应用中的弱加密。<a href="https://replit.com/blog/encryption-y2k-moment">原文</a></p>
+        </li>
+        <li>
+          <p><span class="tag">行业</span> · <a href="https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez">OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标</a></p>
+          <p class="meta">IT之家（转述彭博社）· 北京时间 12 月 5 日 07:11</p>
+          <p>报道称，OpenAI 总裁格雷格·布罗克曼在内部备忘录中将“时间折现收入”列为核心指标，周活跃用户数则作为间接指标，反映上市前经营关注点的变化。<a href="https://www.ithome.com/1/037/328.htm">原文</a></p>
+        </li>
+        <li>
+          <p><span class="tag">行业</span> · <a href="https://aihot.news/items/rdickp8zooc1r408faowh23p6">SemiAnalysis 分析美国会听证后中美 AI 芯片政策升级与走私数据</a></p>
+          <p class="meta">SemiAnalysis · 北京时间 12 月 5 日 06:19</p>
+          <p>该分析利用贸易统计讨论 AI 芯片经第三地流转的规模，并梳理美国可能采取的政策路径。文中数据与政策判断属于原作者分析。<a href="https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things">原文</a></p>
+        </li>
+        <li>
+          <p><span class="tag">教程</span> · <a href="https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu">Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上</a></p>
+          <p class="meta">Ado Kukic · 北京时间 12 月 5 日 06:50</p>
+          <p>文章介绍了通过工具搜索和延迟加载不常用工具，减少多 MCP server 工具定义占用上下文的配置思路，并报告了超过 85% 的开销降幅。<a href="https://x.com/adocomplete/status/2128985231051120656">原文</a></p>
+        </li>
+        <li>
+          <p><span class="tag">论文</span> · <a href="https://aihot.news/items/chy1pqqfkaza4gi6mqhzrbuaj">UC Berkeley 团队发布 FantasticML 基准，专家验证 48 项任务评测智能体 ML 研究能力</a></p>
+          <p class="meta">Berkeley RDI · 北京时间 12 月 3 日 08:00</p>
+          <p>FantasticML 包含 48 项专家验证的机器学习研究任务，覆盖七个方向，并使用独立验证器评估结果，旨在衡量 AI 智能体完成真实 ML 研究任务的能力。<a href="https://rdi.berkeley.edu/blog/fantasticml">原文</a></p>
+        </li>
+      </ol>
+      <p class="disclaimer">摘要依据 AIHOT 精选内容整理；涉及申报、政策或研究结论时，请以各条所链接的原始来源为准。</p>
+    </article>
+  </main>
+</body>
+</html>
