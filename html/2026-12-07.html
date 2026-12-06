@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="2026 年 12 月 7 日 AI 每日资讯：Claude 交互式可视化、Claude Code /goal、Artifacts 与安全讨论。">
+  <title>AI 每日资讯 · 2026-12-07</title>
+  <style>
+    :root { color-scheme: light; --ink: #172033; --muted: #667085; --accent: #5146e5; --line: #e7e9f0; --paper: #fff; --canvas: #f5f6fb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--canvas); color: var(--ink); font: 16px/1.8 system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
+    main { width: min(880px, calc(100% - 32px)); margin: 42px auto; padding: clamp(24px, 5vw, 56px); background: var(--paper); border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 12px 40px #1720330c; }
+    h1 { margin: 0 0 8px; font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1.2; letter-spacing: -.04em; }
+    h1::before { content: "DAILY AI BRIEFING"; display: block; margin-bottom: 14px; color: var(--accent); font-size: .72rem; letter-spacing: .16em; }
+    h2 { margin: 2.2em 0 .8em; padding-bottom: .4em; border-bottom: 1px solid var(--line); font-size: 1.4rem; }
+    ol { padding-left: 1.5em; }
+    li { padding-left: .25em; margin: 1.2em 0; color: #344054; }
+    li p { margin: .35em 0; }
+    a { color: #4338ca; text-decoration: none; text-underline-offset: 3px; }
+    a:hover { text-decoration: underline; }
+    .meta, .disclaimer { color: var(--muted); font-size: .93rem; }
+    .notice { margin: 0 0 2em; padding: 14px 18px; border-left: 3px solid var(--accent); border-radius: 0 8px 8px 0; background: #f5f4ff; color: var(--muted); }
+    .notice p { margin: 0; }
+    .tag { color: var(--accent); font-size: .85rem; font-weight: 650; }
+    @media (max-width: 600px) { main { width: 100%; margin: 0; padding: 28px 20px; border: 0; border-radius: 0; } body { font-size: 15px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+      <h1>AI 每日资讯 · 2026-12-07</h1>
+      <div class="notice"><p>来源：<a href="https://aihot.news/">AIHOT 精选</a>，近 24 小时资讯；整理时间：北京时间 2026 年 12 月 7 日 06:00。AIHOT 的 12 月 7 日日报尚未发布（日报每天 08:00 发布），以下内容据其近 24 小时精选整理，并非 12 月 7 日日报。</p></div>
+      <h2>今日要点</h2>
+      <p>Anthropic 开发者关系员工分享了 Claude 对话内交互式可视化和 Claude Code <code>/goal</code> 的用法；另有 Advent of Claude 演示 Artifacts 调用 Claude。Hugging Face CEO 分享电视采访，开发者 François Chollet 则就椭圆曲线密码安全发表了个人判断。</p>
+      <h2>精选资讯</h2>
+      <ol>
+        <li>
+          <p><span class="tag">教程</span> · <a href="https://aihot.news/items/meyifrvongrxyvq6jmpjyxhtx">Anthropic 员工讲解 Claude 聊天内交互式可视化的用法</a></p>
+          <p class="meta">Ado Kukic（Anthropic 开发者关系）· 北京时间 12 月 7 日 05:21</p>
+          <p>Ado Kukic 介绍 Claude 如何按问题生成交互式 HTML 可视化：用户可以点击图中元素继续提问，也可以要求添加滑块或上传 CSV 制图。<a href="https://x.com/adocomplete/status/2129687810810724826">原文</a></p>
+        </li>
+        <li>
+          <p><span class="tag">教程</span> · <a href="https://aihot.news/items/esdmdcb323qh4itvayb0zzlpp">Anthropic 员工实测 Claude Code /goal：Stop hook 驱动目标检查直到条件达成</a></p>
+          <p class="meta">Ado Kukic（Anthropic 开发者关系）· 北京时间 12 月 7 日 03:05</p>
+          <p>Kukic 说明 <code>/goal</code> 使用会话级 Stop prompt hook 检查目标和对话；未达成时，检查器会给出引导下一轮的理由。<a href="https://x.com/adocomplete/status/2129653467438624817">原文</a></p>
+        </li>
+        <li>
+          <p><span class="tag">行业</span> · <a href="https://aihot.news/items/xxoh229389ls5p4v77o8sx32a">Hugging Face CEO Clément Delangue 分享 CBS Face the Nation 采访视频</a></p>
+          <p class="meta">Clément Delangue · 北京时间 12 月 7 日 01:10</p>
+          <p>Delangue 转发了自己接受 Margaret Brennan 采访的视频，并表示采访时间较短，没能谈到开源 AI 等话题。<a href="https://x.com/ClementDelangue/status/2129624519023469036">原文</a></p>
+        </li>
+        <li>
+          <p><span class="tag">教程</span> · <a href="https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi">Anthropic 演示 Advent of Claude 第 5 天：让 Artifacts 直接调用 Claude</a></p>
+          <p class="meta">Ado Kukic（Anthropic 开发者关系）· 北京时间 12 月 6 日 08:00</p>
+          <p>演示展示了可直接调用 Claude 并根据用户输入动态回应的 Artifact；AIHOT 摘要称该流程无需用户接触 API key，也不需要自行托管。<a href="https://x.com/adocomplete/status/2129365260142551501">原文</a></p>
+        </li>
+        <li>
+          <p><span class="tag">行业</span> · <a href="https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0">François Chollet 称 ECC 已被削弱，256 bit 及以下应视为不安全</a></p>
+          <p class="meta">François Chollet · 北京时间 12 月 6 日 02:43</p>
+          <p>Chollet 转引 Anthropic 与 OpenAI 的联合声明后，发表了自己对 ECC 风险的判断，认为 256 bit 及以下应视为不安全。该强度判断是作者观点，宜结合原文及密码学专业评估理解。<a href="https://x.com/fchollet/status/2129285542634570186">原文</a></p>
+        </li>
+      </ol>
+      <p class="disclaimer">摘要依据 AIHOT 精选内容整理；涉及安全性等判断时，请阅读原文并以独立的专业评估为准。</p>
+    </article>
+  </main>
+</body>
+</html>
