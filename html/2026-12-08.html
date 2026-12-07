@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="2026 年 12 月 8 日 AI 每日资讯：编码智能体、Claude Code advisor、Copilot Fusion、开源模型与行业动态。">
+  <title>AI 每日资讯 · 2026-12-08</title>
+  <style>
+    :root { color-scheme: light; --ink: #172033; --muted: #667085; --accent: #5146e5; --line: #e7e9f0; --paper: #fff; --canvas: #f5f6fb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--canvas); color: var(--ink); font: 16px/1.8 system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
+    main { width: min(880px, calc(100% - 32px)); margin: 42px auto; padding: clamp(24px, 5vw, 56px); background: var(--paper); border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 12px 40px #1720330c; }
+    h1 { margin: 0 0 8px; font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1.2; letter-spacing: -.04em; }
+    h1::before { content: "DAILY AI BRIEFING"; display: block; margin-bottom: 14px; color: var(--accent); font-size: .72rem; letter-spacing: .16em; }
+    h2 { margin: 2.2em 0 .8em; padding-bottom: .4em; border-bottom: 1px solid var(--line); font-size: 1.4rem; }
+    ol { padding-left: 1.5em; }
+    li { padding-left: .25em; margin: 1.2em 0; color: #344054; }
+    li p { margin: .35em 0; }
+    a { color: #4338ca; text-decoration: none; text-underline-offset: 3px; }
+    a:hover { text-decoration: underline; }
+    .meta, .disclaimer { color: var(--muted); font-size: .93rem; }
+    .notice { margin: 0 0 2em; padding: 14px 18px; border-left: 3px solid var(--accent); border-radius: 0 8px 8px 0; background: #f5f4ff; color: var(--muted); }
+    .notice p { margin: 0; }
+    .tag { color: var(--accent); font-size: .85rem; font-weight: 650; }
+    @media (max-width: 600px) { main { width: 100%; margin: 0; padding: 28px 20px; border: 0; border-radius: 0; } body { font-size: 15px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+      <h1>AI 每日资讯 · 2026-12-08</h1>
+      <div class="notice"><p>来源：<a href="https://aihot.news/">AIHOT 精选</a>，过去 24 小时资讯；整理时间：北京时间 2026 年 12 月 8 日 06:00。AIHOT 的 12 月 8 日日报尚未发布（日报每天 08:00 发布），以下据其近 24 小时精选整理，并非 12 月 8 日日报。</p></div>
+      <h2>今日要点</h2>
+      <p>今天的精选聚焦 AI 编码工具与智能体工程：Claude Code 增加 advisor 功能，GitHub 发布 Copilot Fusion；研究方面，Anthropic 的随机对照试验显示 Claude Code 提升了研究使用率与立项数，但未提高论文产出和质量。另有开源模型、天气降尺度、安全监控以及聊天机器人相关诉讼进展。</p>
+      <h2>精选资讯</h2>
+      <ol>
+        <li>
+          <p><span class="tag">实践</span> · <a href="https://aihot.news/items/vvv37dul17gqokz1zmxrrymkl">Grok Bot 工程负责人批驳「software factory」一词，列出改进编码智能体的七类技术</a></p>
+          <p class="meta">Lauren Tan（SpaceX / Grok Bot）· 北京时间 12 月 8 日 05:08</p>
+          <p>Lauren Tan 认为「software factory」已沦为空洞行话，并呼吁具体讨论能真正改善编码智能体的技术；她整理了自己演讲中归纳的七类实践，强调不必依赖厂商专有产品。<a href="https://x.com/poteto/status/2130046873268334977">原文</a></p>
+        </li>
+        <li>
+          <p><span class="tag">论文</span> · <a href="https://aihot.news/items/n9ivcfclfbz7ucgt379yy4qzi">Anthropic 随机对照试验：Claude Code 能否加速社会科学研究</a></p>
+          <p class="meta">Anthropic Research · 北京时间 12 月 7 日 00:00</p>
+          <p>研究向 400 名此前未使用编码智能体的定量社会科学家随机提供两个月 Claude Code，并随访六个月。结果显示使用率和立项数上升，但论文产出与质量没有提高。<a href="https://www.anthropic.com/research/social-science-rct">原文</a></p>
+        </li>
+        <li>
+          <p><span class="tag">产品</span> · <a href="https://aihot.news/items/akb92r29d71pr0h6pi4b90j6w">Goodfire 为 Kimi K3.1 Pro 发布基于激活探针的安全监控系统</a></p>
+          <p class="meta">Goodfire Research · 北京时间 12 月 7 日 00:00</p>
+          <p>该监控器读取模型内部激活，覆盖滥用、越权操作、奖励作弊和提示注入等行为。Goodfire 称其表现对标前沿模型安全防护，并提供红队数据与级联架构等部署细节。<a href="https://www.goodfire.com/research/kimi-k3-1-monitors">原文</a></p>
+        </li>
+        <li>
+          <p><span class="tag">实践</span> · <a href="https://aihot.news/items/kxef0jx6pfcpc567rswg6ftfh">Claude Code 推出 advisor 功能，可在关键节点引入另一模型提供建议</a></p>
+          <p class="meta">Ado Kukic（Anthropic）· 北京时间 12 月 8 日 01:35</p>
+          <p>用户可指定顾问模型；Claude Code 会在选择方案前、同一错误反复出现时或准备结束任务前征询建议。顾问能看到对话与工具结果；若建议与证据冲突，Claude 会说明而非盲从。<a href="https://x.com/adocomplete/status/2129993310014222790">原文</a></p>
+        </li>
+        <li>
+          <p><span class="tag">产品</span> · <a href="https://aihot.news/items/hn1zhutmbcpt8d4me3s1155nh">GitHub Copilot Fusion 正式发布，官方称其编码智能体榜单登顶且成本约为 Claude Code 三分之一</a></p>
+          <p class="meta">GitHub Blog · 北京时间 12 月 8 日 00:54</p>
+          <p>Copilot Fusion 面向所有 Copilot 计划开放，提供 Standard、High、Max 三档努力等级。GitHub 的介绍还列出多模型路由工作流与成本数据，可据此评估其模型编排方式。<a href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/">原文</a></p>
+        </li>
+        <li>
+          <p><span class="tag">模型</span> · <a href="https://aihot.news/items/eekcf18ngib653b02wbk1r3me">Ai2 开源 Vernier，将 NOAA 天气预报降尺度到 100 米分辨率</a></p>
+          <p class="meta">Ai2 / Allen Institute for AI · 北京时间 12 月 7 日 16:00</p>
+          <p>Vernier 将 NOAA 未来两天预报细化至 100 米网格，覆盖美国本土及加拿大、墨西哥部分地区，并提供风速、温度、露点地图和置信区间。<a href="https://allenai.org/blog/weather-downscaling">原文</a></p>
+        </li>
+        <li>
+          <p><span class="tag">模型</span> · <a href="https://aihot.news/items/z2t73byvtylpl830uom6uk14p">蚂蚁开源百灵 Ling-3.2-flash 多模态 MoE 模型</a></p>
+          <p class="meta">蚂蚁百灵 · 北京时间 12 月 8 日 00:58</p>
+          <p>官方称该模型总参数量为 560B、每 token 激活 25B，支持 1M token 上下文；在 Artificial Analysis Intelligence Index v5.0.2 上得分 33，较 Ling-3.1-flash-1019 提高 3 分。<a href="https://x.com/AntLingAGI/status/2129983905034100982">原文</a></p>
+        </li>
+        <li>
+          <p><span class="tag">行业</span> · <a href="https://aihot.news/items/q9azxqxg4bpkm5w589ez7ow13">OpenAI 申请驳回 Tumbler Ridge 校园枪击案相关诉讼，法官拒绝封存 ChatGPT 对话记录</a></p>
+          <p class="meta">TechCrunch：AI · 北京时间 12 月 7 日 23:47</p>
+          <p>OpenAI 向联邦法院申请驳回相关诉讼，并辩称没有法律义务向执法部门报告涉案人员与 ChatGPT 的互动或其犯罪行为；法官拒绝了封存对话记录的请求。<a href="https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/">原文</a></p>
+        </li>
+      </ol>
+      <p class="disclaimer">摘要依据 AIHOT 精选内容整理；产品能力、研究结论及诉讼进展请以原文为准。</p>
+    </article>
+  </main>
+</body>
+</html>
