@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="2026 年 12 月 9 日 AI 每日资讯：Nano Banana 3、AI 监管、智能体工程与科学研究。">
+  <title>AI 每日资讯 · 2026-12-09</title>
+  <style>
+    :root { color-scheme: light; --ink: #172033; --muted: #667085; --accent: #5146e5; --line: #e7e9f0; --paper: #fff; --canvas: #f5f6fb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--canvas); color: var(--ink); font: 16px/1.8 system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
+    main { width: min(880px, calc(100% - 32px)); margin: 42px auto; padding: clamp(24px, 5vw, 56px); background: var(--paper); border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 12px 40px #1720330c; }
+    h1 { margin: 0 0 8px; font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1.2; letter-spacing: -.04em; }
+    h1::before { content: "DAILY AI BRIEFING"; display: block; margin-bottom: 14px; color: var(--accent); font-size: .72rem; letter-spacing: .16em; }
+    h2 { margin: 2.2em 0 .8em; padding-bottom: .4em; border-bottom: 1px solid var(--line); font-size: 1.4rem; }
+    ol { padding-left: 1.5em; }
+    li { padding-left: .25em; margin: 1.2em 0; color: #344054; }
+    li p { margin: .35em 0; }
+    a { color: #4338ca; text-decoration: none; text-underline-offset: 3px; }
+    a:hover { text-decoration: underline; }
+    .meta, .disclaimer { color: var(--muted); font-size: .93rem; }
+    .notice { margin: 0 0 2em; padding: 14px 18px; border-left: 3px solid var(--accent); border-radius: 0 8px 8px 0; background: #f5f4ff; color: var(--muted); }
+    .notice p { margin: 0; }
+    .tag { color: var(--accent); font-size: .85rem; font-weight: 650; }
+    @media (max-width: 600px) { main { width: 100%; margin: 0; padding: 28px 20px; border: 0; border-radius: 0; } body { font-size: 15px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+      <h1>AI 每日资讯 · 2026-12-09</h1>
+      <div class="notice"><p>来源：<a href="https://aihot.news/">AIHOT 精选</a>，近 24 小时资讯；整理时间：北京时间 2026 年 12 月 9 日 06:00。AIHOT 的 12 月 9 日日报尚未发布（日报每天 08:00 发布），以下据其近 24 小时精选整理，并非 12 月 9 日日报。</p></div>
+      <h2>今日要点</h2>
+      <p>Google 将 Nano Banana 3 推向更多图像编辑入口；Anthropic 高管与微软总裁则分别谈到州级 AI 安全立法和更具约束力的 AI 监管。工程实践方面，Anthropic 分享了快速增长下的代码审查经验及 agent harness 反模式；另有 Claude 在 Slack 正式开放，以及 AI 协助天文搜索发现矮行星候选体的研究案例。</p>
+      <h2>精选资讯</h2>
+      <ol>
+        <li>
+          <p><span class="tag">产品</span> · <a href="https://aihot.news/items/sr8negro0jb9ce56he6n94fst">Nano Banana 3 开始在 Google Pics 推出</a></p>
+          <p class="meta">Google · 北京时间 12 月 9 日 05:07</p>
+          <p>Google 宣布 Nano Banana 3 开始在 Google Pics 中推出，支持将图像拆分为图层、一键移除或替换物体、混合参考图，并从 Inspiration Gallery 混搭创意；官方称画面细节也有所提升。<a href="https://x.com/Google/status/2130408856610054484">原文</a></p>
+        </li>
+        <li>
+          <p><span class="tag">观点</span> · <a href="https://aihot.news/items/cthj7e8tq1iptqw0imktxrv1x">Dario Amodei 回应加州 AI 安全法案并给出初步看法</a></p>
+          <p class="meta">Dario Amodei · 北京时间 12 月 9 日 05:07</p>
+          <p>Amodei 提到加州公布的 ASSURE Act 与 Keep Human Control of AI Act，称 Anthropic 尚未正式表态，但总体乐见相关立法。他的意见代表公司负责人当前的初步看法，并非正式政策声明。<a href="https://x.com/DarioAmodei/status/2130409054237298715">原文</a></p>
+        </li>
+        <li>
+          <p><span class="tag">产品</span> · <a href="https://aihot.news/items/na6pfpf0ggs7mvbuoe3x0hv4i">NVIDIA 详解在 Vera Rubin 和 Blackwell 上部署 Amazon Ergo 编码智能体</a></p>
+          <p class="meta">NVIDIA Technical Blog · 北京时间 12 月 8 日 00:00</p>
+          <p>NVIDIA 与 RadixArk、SGLang 团队介绍了针对 Amazon Ergo 开放权重编码模型的推理优化，涵盖投机解码、跨 GPU 专家通信和分层 KV 缓存复用，并给出多种软件栈上的部署数据。<a href="https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/">原文</a></p>
+        </li>
+        <li>
+          <p><span class="tag">实践</span> · <a href="https://aihot.news/items/mubutyih473hx06juaj7ii87n">Anthropic 分享 PR 数量每 45 天翻倍后如何跟上代码审查</a></p>
+          <p class="meta">Anthropic Claude.dev · 北京时间 12 月 8 日 20:00</p>
+          <p>Anthropic 工程师回顾了 23 周内每周合并 PR 从 3,099 增至 38,876 的经历，并介绍如何用 Claude Approvals 和 Code Review 扩大审查能力。文中数据和经验来自 Anthropic 自身工程实践。<a href="https://claude.dev/blog/our-prs-doubled-every-45-days/">原文</a></p>
+        </li>
+        <li>
+          <p><span class="tag">观点</span> · <a href="https://aihot.news/items/soxp8zx9lcoyk7mp5zm2qsnwf">微软总裁 Brad Smith 提出五步约束性 AI 监管方案</a></p>
+          <p class="meta">The Verge：AI · 北京时间 12 月 9 日 02:21</p>
+          <p>Brad Smith 呼吁以法律限制高风险能力、政府评估前沿模型、云服务商身份核验、AI 事件响应及国际合作等措施加强治理。这是微软总裁在活动上的主张，具体政策仍需由立法与监管程序决定。<a href="https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety">原文</a></p>
+        </li>
+        <li>
+          <p><span class="tag">产品</span> · <a href="https://aihot.news/items/jr4ype7v6x3qg57wzeire3x1l">Claude Tag 在 Slack 正式可用</a></p>
+          <p class="meta">Claude Blog · 北京时间 12 月 8 日 08:00</p>
+          <p>Anthropic 宣布 Claude Tag 正式开放，用户可在 Slack 频道和群聊中通过 @Claude 交付工作；官方文章还介绍了开放范围、管理和计费细节。<a href="https://claude.com/blog/claude-tag-generally-available-in-slack">原文</a></p>
+        </li>
+        <li>
+          <p><span class="tag">研究</span> · <a href="https://aihot.news/items/lnyv9zrzkr45ruc04y4c8043i">研究者用 Claude 在公开望远镜档案中发现新的矮行星候选体</a></p>
+          <p class="meta">Anthropic Research · 北京时间 12 月 8 日 00:00</p>
+          <p>研究者称，Claude Fable 5.2 在不到五小时内编写了 shift-and-stack 软件，并在 TESS 公开档案中找到一个新的矮行星候选体，估计直径约 700–900 公里。该发现仍是候选体，相关天文学结论以研究原文为准。<a href="https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data">原文</a></p>
+        </li>
+        <li>
+          <p><span class="tag">实践</span> · <a href="https://aihot.news/items/s8gkkfb024qfp3chqtkcgly37">Anthropic 解析 agent harness 反模式并发布审计命令</a></p>
+          <p class="meta">Anthropic Claude.dev · 北京时间 12 月 8 日 20:00</p>
+          <p>Anthropic 总结了可能拖累新模型的 harness 设计，包括冗余评审、僵化流程、狭窄工具和过度拆分子智能体等，并介绍用于检查 harness 与 prompt 的审计命令。文中成本变化来自其自有基准测试。<a href="https://claude.dev/blog/unhobbling-agent-harnesses/">原文</a></p>
+        </li>
+      </ol>
+      <p class="disclaimer">摘要依据 AIHOT 精选内容整理；排名、产品能力、研究结论及监管观点请以各条所链接的原始来源为准。</p>
+    </article>
+  </main>
+</body>
+</html>
