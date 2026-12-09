@@ -38,7 +38,7 @@ class SyncTests(unittest.TestCase):
                 self.assertEqual(metadata["date"], f"{path.stem}T06:00:00+08:00")
                 self.assertTrue(metadata["description"].startswith(expected))
                 self.assertNotIn("\n# ", "\n" + body)
-                self.assertTrue(body.startswith("> 来源："))
+                self.assertTrue(body.startswith(markers[0]))
                 for marker in markers:
                     self.assertIn(marker, body)
                 self.assertEqual(path.read_bytes(), original)
@@ -58,6 +58,7 @@ class SyncTests(unittest.TestCase):
             self.assertEqual(
                 metadata["description"], "Bold and linked code & emphasis. Continuation."
             )
+            self.assertTrue(body.startswith("> Ignore source\n\n"))
             self.assertIn("**Bold** and [linked]", body)
 
     def test_summary_priority_fallback_and_length_limit(self):
