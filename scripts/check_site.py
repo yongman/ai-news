@@ -105,7 +105,7 @@ def verify(public):
         expected_links = re.findall(r"\[[^]]+\]\(((?:[^()]|\([^()]*\))*)\)", original)
         assert parsed.content_hrefs == expected_links, f"{slug}: changed Markdown links"
         if re.search(r"^>\s", original, re.M):
-            assert parsed.content_counts["blockquote"], f"{slug}: missing source notice"
+            assert parsed.content_counts["blockquote"], f"{slug}: missing rendered blockquote"
         if re.search(r"^\d+\.\s", original, re.M):
             assert parsed.content_counts["ol"], f"{slug}: missing ordered lists"
         if re.search(r"^\s+-\s", original, re.M):
