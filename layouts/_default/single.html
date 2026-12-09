@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="{{ .Site.LanguageCode }}">
+<head>{{ partial "head.html" . }}</head>
+<body>
+  <nav class="site-reader-nav" aria-label="简报导航">
+    <a href="{{ .Site.Home.RelPermalink }}">← 返回首页</a>
+    <a href="{{ "posts/" | relURL }}">资讯归档</a>
+  </nav>
+  <main class="site-article">
+    <article>
+      <header class="site-article-header">
+        <p class="site-eyebrow">DAILY AI BRIEFING</p>
+        <h1>{{ .Title }}</h1>
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006 年 1 月 2 日" }}</time>
+      </header>
+      <div class="article-content">{{ .Content }}</div>
+    </article>
+  </main>
+  <nav class="site-pagination" aria-label="相邻简报">
+    <div>
+      {{ with .PrevInSection }}
+      <a href="{{ .RelPermalink }}" rel="prev"><span>← 上一期</span><strong>{{ .Title }}</strong></a>
+      {{ end }}
+    </div>
+    <div>
+      {{ with .NextInSection }}
+      <a href="{{ .RelPermalink }}" rel="next"><span>下一期 →</span><strong>{{ .Title }}</strong></a>
+      {{ end }}
+    </div>
+  </nav>
+</body>
+</html>

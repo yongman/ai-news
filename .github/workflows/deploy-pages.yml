@@ -1,0 +1,98 @@
+name: Build and deploy Hugo to Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "news/**"
+      - "layouts/**"
+      - "static/**"
+      - "assets/**"
+      - "scripts/**"
+      - "config.toml"
+      - "hugo.toml"
+      - ".github/workflows/deploy-pages.yml"
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+env:
+  HUGO_VERSION: "0.147.9"
+  TZ: Asia/Shanghai
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Install pinned Hugo Extended
+        shell: bash
+        run: |
+          archive="hugo_extended_${HUGO_VERSION}_linux-amd64.tar.gz"
+          release="https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}"
+          curl --fail --silent --show-error --location "${release}/${archive}" -o "${RUNNER_TEMP}/${archive}"
+          curl --fail --silent --show-error --location "${release}/hugo_${HUGO_VERSION}_checksums.txt" -o "${RUNNER_TEMP}/hugo-checksums.txt"
+          cd "${RUNNER_TEMP}"
+          grep " ${archive}\$" hugo-checksums.txt | sha256sum --check --strict
+          mkdir -p "${RUNNER_TEMP}/hugo-bin"
+          tar -xzf "${archive}" -C "${RUNNER_TEMP}/hugo-bin" hugo
+          echo "${RUNNER_TEMP}/hugo-bin" >> "${GITHUB_PATH}"
+
+      - name: Configure GitHub Pages
+        id: pages
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        uses: actions/configure-pages@v5
+
+      - name: Test Markdown synchronization
+        run: python3 -m unittest discover -s scripts/tests -v
+
+      - name: Generate Hugo content
+        run: python3 scripts/sync_news_to_hugo.py
+
+      - name: Build site
+        env:
+          PAGES_BASE_URL: ${{ steps.pages.outputs.base_url }}
+        run: |
+          if [ -n "${PAGES_BASE_URL}" ]; then
+            hugo --minify --baseURL "${PAGES_BASE_URL%/}/"
+          else
+            hugo --minify
+          fi
+
+      - name: Verify generated site
+        run: python3 scripts/check_site.py
+
+      - name: Upload Pages artifact
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,14 @@
+baseURL = "https://yongman.github.io/ai-news/"
+languageCode = "zh-cn"
+title = "AI 每日资讯"
+timeZone = "Asia/Shanghai"
+hasCJKLanguage = true
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
+
+[params]
+  description = "每天一份 AI 简报，精选模型、产品、行业动态与研究进展。"
+
+[outputs]
+  home = ["HTML", "RSS"]
+  section = ["HTML", "RSS"]
