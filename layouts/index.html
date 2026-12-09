@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="{{ .Site.LanguageCode }}">
+<head>{{ partial "head.html" . }}</head>
+<body class="site-index">
+  {{ partial "header.html" . }}
+  <main class="site-home">
+    <div class="site-intro">
+      <p class="site-eyebrow">DAILY AI BRIEFING</p>
+      <h1>每天一份，<br>读懂 AI 新动态。</h1>
+      <p class="site-description">{{ .Site.Params.description }}</p>
+    </div>
+    <div class="site-section-heading">
+      <h2>每日简报</h2>
+      <span>{{ len (where .Site.RegularPages "Section" "posts") }} 期资讯</span>
+    </div>
+    {{ partial "post-list.html" (where .Site.RegularPages "Section" "posts") }}
+  </main>
+  {{ partial "footer.html" . }}
+</body>
+</html>

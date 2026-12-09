@@ -1,0 +1,6 @@
+/public/
+/resources/
+/.hugo_build.lock
+/content/posts/
+__pycache__/
+*.py[cod]
